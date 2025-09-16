@@ -1,0 +1,78 @@
+body {
+    background: url("depositphotos_382118220-stock-photo-grunge-texture-filter-grain-dust.jpg") no-repeat center;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: rgb(126, 7, 153);
+}
+header {
+    background-color: rgb(6, 0, 8);
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+nav ul li{
+    display: inline;
+    margin: 0 10px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+   -webkit-text-stroke-width:0.5px;
+   -webkit-text-stroke-color: rgb(213, 208, 67);
+
+}
+.banner{
+    text-align: center;
+    background-color: rgba(22, 7, 81, 0.436);
+    padding: 80px 0;
+}
+.shadow-dance-text {
+    font-size: 4rem;
+    color: aliceblue;
+    text-shadow: 5px 5px 0 rgb(0, 64, 255), 10px 10px 0 rgb(94, 2, 94);
+    animation: shadow-dance 2s infinite;
+}
+
+@keyframes shadow-dance {
+    0%, 100% {
+        text-shadow: 5px 5px 0 rgb(94, 7, 106), 10px 10px 0 blue;
+    }
+    50% {
+        text-shadow: -5px -5px 0 rgb(33, 33, 169), -10px -10px 0 rgb(85, 6, 89);
+    }
+}
+section {
+    padding:10px;
+    margin: 0 10px;
+}
+.cartao {
+    border: 1px solid #ddd;
+    border-radius: 2px;
+    padding: 15px;
+    margin-bottom:10px;
+    display:inline-block;
+    width:500px;
+    vertical-align: top;
+    background-color: rgba(5, 1, 13, 0.8);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0,2);
+    transition: transforma 0,3s ease, box-shadow 0,3s ease;
+}
+.cartao:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0,2);
+}
+.cartao img{
+    width: calc(100% - 20px);
+    margin: 0 10px;
+    border-radius: 8px;
+    display: block;
+}
